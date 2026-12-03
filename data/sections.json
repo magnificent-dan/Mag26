@@ -1,0 +1,32 @@
+{
+  "nav": {
+    "links": [
+      {
+        "label": "Work",
+        "target": "#work"
+      },
+      {
+        "label": "Services",
+        "target": "#services"
+      },
+      {
+        "label": "About",
+        "target": "#about"
+      },
+      {
+        "label": "Tools",
+        "target": "#tools"
+      }
+    ],
+    "ctaText": "Start a project",
+    "ctaTarget": "#contact"
+  },
+  "tools": {
+    "heading": "Tools of the trade",
+    "eyebrow": "02 — Tools"
+  },
+  "work": {
+    "heading": "Brands I work with",
+    "eyebrow": "04 — Selected Work"
+  }
+}

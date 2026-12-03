@@ -1,0 +1,40 @@
+{
+  "tools": [
+    {
+      "name": "Photoshop",
+      "icon": "",
+      "iconColor": "",
+      "badgeText": "Ps",
+      "badgeColorA": "#001E36",
+      "badgeColorB": "",
+      "badgeTextColor": "#31A8FF"
+    },
+    {
+      "name": "Figma",
+      "icon": "figma",
+      "iconColor": "",
+      "badgeText": "",
+      "badgeColorA": "",
+      "badgeColorB": "",
+      "badgeTextColor": ""
+    },
+    {
+      "name": "Canva",
+      "icon": "",
+      "iconColor": "",
+      "badgeText": "C",
+      "badgeColorA": "#00C4CC",
+      "badgeColorB": "#8B3DFF",
+      "badgeTextColor": "#FFFFFF"
+    },
+    {
+      "name": "CapCut",
+      "icon": "",
+      "iconColor": "",
+      "badgeText": "Cc",
+      "badgeColorA": "#00C2FF",
+      "badgeColorB": "#FE2C55",
+      "badgeTextColor": "#FFFFFF"
+    }
+  ]
+}

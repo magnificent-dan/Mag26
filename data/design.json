@@ -1,0 +1,53 @@
+{
+  "layout": {
+    "width": "full",
+    "grain": true
+  },
+  "fonts": {
+    "display": "Fraunces",
+    "body": "Manrope",
+    "label": "IBM Plex Mono"
+  },
+  "sectionFonts": {
+    "header": {
+      "heading": "default",
+      "body": "default"
+    },
+    "hero": {
+      "heading": "default",
+      "body": "default"
+    },
+    "marquee": {
+      "heading": "default",
+      "body": "default"
+    },
+    "about": {
+      "heading": "default",
+      "body": "default"
+    },
+    "tools": {
+      "heading": "default",
+      "body": "default"
+    },
+    "services": {
+      "heading": "default",
+      "body": "default"
+    },
+    "work": {
+      "heading": "default",
+      "body": "default"
+    },
+    "more": {
+      "heading": "default",
+      "body": "default"
+    },
+    "contact": {
+      "heading": "default",
+      "body": "default"
+    },
+    "footer": {
+      "heading": "default",
+      "body": "default"
+    }
+  }
+}
