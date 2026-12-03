@@ -1,6 +1,6 @@
 {
   "layout": {
-    "width": "full",
+    "width": "wide",
     "grain": true
   },
   "fonts": {
@@ -9,7 +9,11 @@
     "label": "Montserrat"
   },
   "sectionFonts": {
-    "contact": {
+    "header": {
+      "heading": "default",
+      "body": "default"
+    },
+    "hero": {
       "heading": "default",
       "body": "default"
     },
@@ -17,11 +21,15 @@
       "heading": "default",
       "body": "default"
     },
-    "header": {
+    "about": {
       "heading": "default",
       "body": "default"
     },
-    "about": {
+    "tools": {
+      "heading": "default",
+      "body": "default"
+    },
+    "services": {
       "heading": "default",
       "body": "default"
     },
@@ -33,19 +41,11 @@
       "heading": "default",
       "body": "default"
     },
-    "hero": {
+    "contact": {
       "heading": "default",
       "body": "default"
     },
     "footer": {
-      "heading": "default",
-      "body": "default"
-    },
-    "tools": {
-      "heading": "default",
-      "body": "default"
-    },
-    "services": {
       "heading": "default",
       "body": "default"
     }
